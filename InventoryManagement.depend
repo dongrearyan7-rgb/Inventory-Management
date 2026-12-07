@@ -1,0 +1,24 @@
+# depslib dependency file v1.0
+1796312104 source:c:\codeblocksprojects\inventorymanagement\main.c
+	<stdio.h>
+
+1796317670 source:c:\codeblocksprojects\inventorymanagement\structures.h..c
+	<stdio.h>
+
+1796319794 source:c:\codeblocksprojects\inventorymanagement_backup\structures.h..c
+	<stdio.h>
+
+1796589922 source:c:\codeblocksprojects\inventorymanagement_backup\products.c
+	<stdio.h>
+	"structures.h"
+	"products.h"
+
+1796590025 source:c:\codeblocksprojects\inventorymanagement_backup\main.c
+	<stdio.h>
+	"products.h"
+
+1796319794 c:\codeblocksprojects\inventorymanagement_backup\structures.h
+	<stdio.h>
+
+1796586536 c:\codeblocksprojects\inventorymanagement_backup\products.h
+
