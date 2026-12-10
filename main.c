@@ -1,6 +1,8 @@
-
 #include <stdio.h>
 #include "products.h"
+#include "stock.h"
+#include "sales.h"
+#include "reports.h"
 
 int main(void)
 {
@@ -22,34 +24,35 @@ int main(void)
         printf("\nEnter your choice: ");
         scanf("%d", &choice);
 
-        switch (choice)
-        {
-            case 1:
-                product_menu();
-                break;
+        switch (choice){
+            
+    case 1:
+        product_menu();
+        break;
 
-            case 2:
-                printf("\nStock Management is under development.\n");
-                break;
+    case 2:
+        stock_menu();
+        break;
 
-            case 3:
-                printf("\nSales Management is under development.\n");
-                break;
+    case 3:
+        salesMenu();
+        break;
 
-            case 4:
-                printf("\nBilling System is under development.\n");
-                break;
+    case 4:
+        billing_menu();
+        break;
 
-            case 5:
-                printf("\nReports are under development.\n");
-                break;
+    case 5:
+        report_menu();
+        break;
 
-            case 6:
-                printf("\nThank you for using our system!\n");
-                break;
+    case 6:
+        printf("\nThank you for using our system!\n");
+        break;
 
-            default:
-                printf("\nInvalid choice! Please try again.\n");
+    default:
+        printf("\nInvalid choice! Please try again.\n");
+}
         }
 
     } while (choice != 6);
