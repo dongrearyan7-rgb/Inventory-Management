@@ -12,7 +12,7 @@ int quantity;
 
 void saveproduct(struct product p);
 
-void readproduct(struct product p);
+void readproduct(void);
 
 struct sales{
 
@@ -25,24 +25,9 @@ float amount;
 
 void savesales(struct sales s);
 
-void readsales(struct sales s);
+void readsales(void);
 
 void totalrevenue();
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 #endif
