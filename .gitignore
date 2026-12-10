@@ -53,3 +53,11 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+bin/
+obj/
+*.exe
+*.o
+*.gch
+*.depend
+*.layout
