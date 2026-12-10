@@ -3,6 +3,7 @@
 #include "stock.h"
 #include "sales.h"
 #include "reports.h"
+#include "billing.h"
 
 int main(void)
 {
