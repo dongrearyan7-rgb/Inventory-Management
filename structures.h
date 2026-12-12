@@ -1,9 +1,12 @@
-#include<stdio.h>
+#ifndef STRUCTURES_H
+#define STRUCTURES_H
+
 struct product
 {
-   int ID;
-   char NAME[50];
-   float PRICE;
-   int QUANTITY;
-   int STOCK;
+    int id;
+    char name[50];
+    float price;
+    int quantity;
 };
+
+#endif

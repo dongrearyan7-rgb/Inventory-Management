@@ -25,38 +25,39 @@ int main(void)
         printf("\nEnter your choice: ");
         scanf("%d", &choice);
 
-        switch (choice){
-            
-    case 1:
-        product_menu();
-        break;
+        switch (choice)
+        {
 
-    case 2:
-        stock_menu();
-        break;
+        case 1:
+            product_menu();
+            break;
 
-    case 3:
-        salesMenu();
-        break;
+        case 2:
+            stock_menu();
+            break;
 
-    case 4:
-        billing_menu();
-        break;
+        case 3:
+            salesMenu();
+            break;
 
-    case 5:
-        report_menu();
-        break;
+        case 4:
+            billing_menu();
+            break;
 
-    case 6:
-        printf("\nThank you for using our system!\n");
-        break;
+        case 5:
+            report_menu();
+            break;
 
-    default:
-        printf("\nInvalid choice! Please try again.\n");
-}
+        case 6:
+            printf("\nThank you for using our system!\n");
+            break;
+
+        default:
+            printf("\nInvalid choice! Please try again.\n");
         }
+    }
 
-    } while (choice != 6);
+    while (choice != 6);
 
     return 0;
 }

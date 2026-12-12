@@ -14,25 +14,4 @@ void lowstockreport(void);
 void report_menu(void);
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 #endif

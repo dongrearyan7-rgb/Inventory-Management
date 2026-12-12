@@ -1,34 +1,23 @@
 #ifndef DATABASE_H
 #define DATABASE_H
 
-struct product{
-
-int id;
-char name[50];
-float price;
-int quantity;
-
-};
+#include "structures.h"
 
 void saveproduct(struct product p);
-
 void readproduct(void);
 
-struct sales{
-
-int id;
-char name[10];
-int quantitysold;
-float amount;
-
+struct sales
+{
+    int id;
+    char name[50];
+    int quantitysold;
+    float amount;
 };
 
 void savesales(struct sales s);
-
 void readsales(void);
+void totalrevenue(void);
 
-void totalrevenue();
-
+void updateproductstock(int id, int newquantity);
 
 #endif
-
